@@ -9,4 +9,9 @@
 *.egg-info/
 build/
 dist/
-bazel-out
+
+# uv / venv
+.venv/
+
+# pytest
+.pytest_cache/
